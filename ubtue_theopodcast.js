@@ -1,6 +1,6 @@
 {
 	"translatorID": "207ee4d9-6ba4-45c3-b2b8-cdb5f16ef977",
-	"label": "ubtue_DublinCore",
+	"label": "ubtue_theopodcast",
 	"creator": "",
 	"target": "rss",
 	"minVersion": "5.0",

@@ -1,6 +1,6 @@
 {
 	"translatorID": "207ee4d9-6ba4-45c3-b2b8-cdb5f16ef942",
-	"label": "ubtue_RSS",
+	"label": "ubtue_RSS_podcast",
 	"creator": "",
 	"target": "rss",
 	"minVersion": "5.0",
