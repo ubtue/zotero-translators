@@ -79,7 +79,6 @@ function doImport() {
     }
   
     let doc = new DOMParser().parseFromString(xml, "text/xml");
-    let items = doc.getElementsByTagName("item");
 
     let rssItems = Array.from(doc.getElementsByTagName("item"));
     let index = 0;
